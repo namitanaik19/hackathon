@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+h1 {
+    text-shadow: 0 0 10px #7a00ff;
+    background: rgba(0,0,0,0.5);
+    padding: 10px;
+    border-radius: 8px;
+}
+textarea {
+    width: 80%;
+    max-width: 500px;
+    height: 100px;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    background: rgba(0,0,0,0.6);
+    color: white;
+}
+button {
+    background: #4e00c2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #7a00ff;
+    transition: 0.3s;
+}
+button:hover {
+    background: #7a00ff;
+    box-shadow: 0 0 25px #b366ff;
+}
+#output {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    min-height: 100px;
+    opacity: 0;
+    transition: opacity 1s ease-in;
+}
+#output.show {
+    opacity: 1;
+}
+/* Stars animation */
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+    animation: twinkle 2s infinite;
+    z-index: -100;
+}
+@keyframes twinkle {
+    0%, 100% { opacity: 0.8; }
+    50% { opacity: 0.3; }
+}
+/* Rocket animation */
+.rocket {
+    position: fixed;
+    bottom: -100px;
+    left: -100px;
+    width: 80px;
+    animation: fly 8s linear infinite;
+    z-index: 1;
+}
+@keyframes fly {
+    0% { transform: translate(-100px, 100px) rotate(45deg); }
+    100% { transform: translate(120vw, -120vh) rotate(45deg); }
+}
